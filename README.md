@@ -88,7 +88,7 @@ vuka-path-app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/vuka-path-app.git
+git clone https://github.com/RayKing18/vuka-path-app.git
 ```
 
 ### 2. Navigate into the project
